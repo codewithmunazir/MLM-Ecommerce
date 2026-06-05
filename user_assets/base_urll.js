@@ -1,0 +1,1 @@
+var ubase_Url = "https://freeshopping.life/";
